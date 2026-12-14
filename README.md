@@ -112,3 +112,7 @@ File → Open LaTeX Project… (⇧⌘O): pick the project folder or its main `.
 | `Sources/TeXReview.swift`, `TeXComments.swift`, `TeXDiff.swift`, `TeXHistory.swift` | Comments, tracked changes (Myers word diff), history |
 | `Sources/TeXCompiler.swift` | Runs Tectonic and parses its errors |
 | `Tests/main.swift` | Self-test that drives the real app window |
+
+## License
+
+[MIT](LICENSE)
